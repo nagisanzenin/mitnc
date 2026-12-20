@@ -12,6 +12,14 @@ On December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI rese
 
 Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.
 
+## Community Adoption
+
+[![Public repositories using MITNC](https://nagisanzenin.github.io/mitnc-pulse/badges/repositories.svg)](https://nagisanzenin.github.io/mitnc-pulse/#explore)
+[![Distinct GitHub owners](https://nagisanzenin.github.io/mitnc-pulse/badges/owners.svg)](https://nagisanzenin.github.io/mitnc-pulse/#rankings)
+[![Repositories adopting MITNC in the past 24 hours](https://nagisanzenin.github.io/mitnc-pulse/badges/adoptions-24h.svg)](https://nagisanzenin.github.io/mitnc-pulse/#live)
+
+[MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse#adoption-badges) independently tracks public GitHub repositories, excluding forks. Coverage is partial. The 24-hour count uses adoption commit times.
+
 ## What `MITNC-1.0` Covers
 
 - **Excluded:** Anthropic, PBC, its affiliates (as defined in [`LICENSE`](LICENSE)), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**.
