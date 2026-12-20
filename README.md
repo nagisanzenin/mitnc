@@ -14,11 +14,12 @@ Public builders should not have to donate code, research, benchmarks, or prose t
 
 ## Community Adoption
 
-[![Public repositories using MITNC](https://nagisanzenin.github.io/mitnc-pulse/badges/repositories.svg)](https://nagisanzenin.github.io/mitnc-pulse/#explore)
-[![Distinct GitHub owners](https://nagisanzenin.github.io/mitnc-pulse/badges/owners.svg)](https://nagisanzenin.github.io/mitnc-pulse/#rankings)
-[![Repositories adopting MITNC in the past 24 hours](https://nagisanzenin.github.io/mitnc-pulse/badges/adoptions-24h.svg)](https://nagisanzenin.github.io/mitnc-pulse/#live)
+[![All-time MITNC repository adopters](https://nagisanzenin.github.io/mitnc-pulse/badges/all-time.svg)](https://nagisanzenin.github.io/mitnc-pulse/#all-time)
+[![Repositories that migrated to MITNC](https://nagisanzenin.github.io/mitnc-pulse/badges/migrated.svg)](https://nagisanzenin.github.io/mitnc-pulse/#migrated)
+[![Adoptions in the past 24 hours](https://nagisanzenin.github.io/mitnc-pulse/badges/adoptions-24h.svg)](https://nagisanzenin.github.io/mitnc-pulse/#last-day)
+[![Distinct owners of active repositories](https://nagisanzenin.github.io/mitnc-pulse/badges/owners.svg)](https://nagisanzenin.github.io/mitnc-pulse/#rankings)
 
-[MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse#adoption-badges) independently tracks public GitHub repositories, excluding forks. Coverage is partial. The 24-hour count uses adoption commit times.
+[MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse#adoption-badges) independently tracks public GitHub repositories, excluding forks. Coverage is partial. All-time counts include projects that later left MITNC. The 24-hour count uses adoption commit times.
 
 ## What `MITNC-1.0` Covers
 
