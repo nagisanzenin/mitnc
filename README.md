@@ -14,10 +14,30 @@ Public builders should not have to donate code, research, benchmarks, or prose t
 
 ## Community Adoption
 
-[![All-time MITNC repository adopters](https://nagisanzenin.github.io/mitnc-pulse/badges/all-time.svg)](https://nagisanzenin.github.io/mitnc-pulse/#all-time)
-[![Repositories that migrated to MITNC](https://nagisanzenin.github.io/mitnc-pulse/badges/migrated.svg)](https://nagisanzenin.github.io/mitnc-pulse/#migrated)
-[![Adoptions in the past 24 hours](https://nagisanzenin.github.io/mitnc-pulse/badges/adoptions-24h.svg)](https://nagisanzenin.github.io/mitnc-pulse/#last-day)
-[![Distinct owners of active repositories](https://nagisanzenin.github.io/mitnc-pulse/badges/owners.svg)](https://nagisanzenin.github.io/mitnc-pulse/#rankings)
+<a href="https://mitncpulse.dev/#all-time">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/all-time.svg">
+    <img src="https://mitncpulse.dev/badges/all-time-light.svg" alt="All-time MITNC repository adopters" height="24">
+  </picture>
+</a>
+<a href="https://mitncpulse.dev/#migrated">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/migrated.svg">
+    <img src="https://mitncpulse.dev/badges/migrated-light.svg" alt="Repositories that migrated to MITNC" height="24">
+  </picture>
+</a>
+<a href="https://mitncpulse.dev/#last-day">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/adoptions-24h.svg">
+    <img src="https://mitncpulse.dev/badges/adoptions-24h-light.svg" alt="Adoptions in the past 24 hours" height="24">
+  </picture>
+</a>
+<a href="https://mitncpulse.dev/#rankings?by=owners">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mitncpulse.dev/badges/owners.svg">
+    <img src="https://mitncpulse.dev/badges/owners-light.svg" alt="Distinct owners of active repositories" height="24">
+  </picture>
+</a>
 
 [MITNC Pulse](https://github.com/nagisanzenin/mitnc-pulse#adoption-badges) independently tracks public GitHub repositories, excluding forks. Coverage is partial. All-time counts include projects that later left MITNC. The 24-hour count uses adoption commit times.
 
